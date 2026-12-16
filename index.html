@@ -13136,7 +13136,7 @@ function dailyOld(day) {
   }
   return (DCACHE[day] = out);
 }
-const DAILY_FROZEN = { 4: ['N058', 'N104', 'famousIsland', 'N157', 'backpack', 'wcQ', 'N165'], 5: ['coffeeDrink', 'N015', 'N344', 'babyAnimal', 'N080', 'N230', 'danceStyle'], 6: ['N003', 'N395', 'socialApp', 'animMovie', 'wcDBL', 'N021', 'N242'], 7: ['slang', 'clothingBrand', 'band', 'N343', 'N278', 'N387', 'N136'], 8: ['roadtrip', 'language', 'N135', 'subreddit', 'N055', 'N397', 'N159'], 9: ['N691', 'N237', 'N786', 'bathroom', 'streaming', 'N602', 'cold'], 13: ['N886', 'euroCapital', 'wcFUL', 'N272', 'superhero', 'N206', 'N262'], 14: ['N501', 'N502', 'N503', 'N504', 'N505', 'N506', 'N507'] }; // days already played live: never reshuffled when the bank grows
+const DAILY_FROZEN = {4: ['N058', 'N104', 'famousIsland', 'N157', 'backpack', 'wcQ', 'N165'], 5: ['coffeeDrink', 'N015', 'N344', 'babyAnimal', 'N080', 'N230', 'danceStyle'], 6: ['N003', 'N395', 'socialApp', 'animMovie', 'wcDBL', 'N021', 'N242'], 7: ['slang', 'clothingBrand', 'band', 'N343', 'N278', 'N387', 'N136'], 8: ['roadtrip', 'language', 'N135', 'subreddit', 'N055', 'N397', 'N159'], 9: ['N691', 'N237', 'N786', 'bathroom', 'streaming', 'N602', 'cold'], 10: ['athlete', 'N326', 'N114', 'N197', 'nightSky', 'tw10m', 'N885'], 11: ['sneaker', 'N889', 'N1107', 'N902', 'N181', 'wcOUGH', 'olympicSport'], 12: ['wcQU', 'N751', 'N606', 'summerdo', 'cheese', 'N299', 'N077'], 13: ['N886', 'euroCapital', 'wcFUL', 'N272', 'superhero', 'N206', 'N262'], 14: ['N501', 'N502', 'N503', 'N504', 'N505', 'N506', 'N507'], 15: ['coffeeDrink', 'N1115', 'N098', 'headPart', 'N643', 'N894', 'danceStyle'], 16: ['N195', 'holiday', 'N657', 'N929', 'wcING', 'N629', 'usState'], 17: ['N068', 'ballsport', 'N1015', 'N959', 'N304', 'famousMtn', 'spaceObject'], 18: ['N833', 'N286', 'metal', 'wcY', 'N010', 'N810', 'nightSky'], 19: ['N824', 'N963', 'clothingBrand', 'schoolSubject', 'N386', 'wcQU', 'N696'], 20: ['N981', 'N004', 'N297', 'getaway', 'N823', 'insect', 'roadtrip'], 21: ['N426', 'N353', 'N984', 'N689', 'fairyTale', 'sneaker', 'fastFood'], 22: ['N316', 'dogBreed', 'africaCountry', 'N234', 'N099', 'N885', 'coffeeDrink'], 23: ['N1047', 'language', 'N038', 'N067', 'N768', 'bedtime', 'boardGame'], 24: ['N081', 'snake', 'N745', 'cheese', 'N221', 'N336', 'streaming'], 25: ['N868', 'summerdo', 'wcCK', 'N794', 'N327', 'landmark', 'N341'], 26: ['N914', 'wcQU', 'ballsport', 'N049', 'N387', 'N056', 'euroCapital'], 27: ['N658', 'N667', 'N994', 'veryTall', 'socialApp', 'kids', 'N108'], 28: ['metal', 'N044', 'N930', 'N1134', 'slang', 'N827', 'winterSport'], 29: ['N219', 'nflTeam', 'N841', 'fastFood', 'N876', 'fridge', 'N799'], 30: ['carBrand', 'N503', 'N037', 'N303', 'pastaDish', 'boardGame', 'N1123'], 31: ['N164', 'N665', 'N067', 'pizza', 'coffeeDrink', 'streaming', 'N602'], 32: ['N807', 'athlete', 'wcTION', 'roadtrip', 'N708', 'N909', 'N205'], 33: ['bedtime', 'birthday', 'N719', 'wcQU', 'N803', 'N087', 'N846'], 34: ['N927', 'wcX', 'N090', 'headPart', 'N086', 'famousIsland', 'N666'], 35: ['N058', 'N649', 'wcOUGH', 'woodsAnimal', 'videoGame', 'N996', 'N159'], 36: ['N240', 'N734', 'satANY', 'N670', 'N014', 'backpack', 'tw10m'], 37: ['cold', 'N893', 'clothingBrand', 'wildCat', 'N1125', 'N809', 'N716'], 38: ['euroCapital', 'N865', 'snake', 'kids', 'N760', 'N645', 'N993'], 39: ['N961', 'mcu', 'N387', 'band', 'N1106', 'N429', 'lose'], 40: ['N1135', 'campfire', 'africaCountry', 'N377', 'N153', 'wcING', 'N262'], 41: ['athlete', 'N055', 'N275', 'wcOUGH', 'techCompany', 'N1107', 'N034'], 42: ['coffeeDrink', 'nightSky', 'N091', 'headPart', 'N917', 'N974', 'N823'], 43: ['N239', 'tw10m', 'pizza', 'sportsTerm', 'N707', 'N333', 'N884']}; // days already played live: never reshuffled when the bank grows
 const DAILY_X = 4; // the first day (Nov 7) that draws from the expanded question bank; earlier days keep their original sets
 NEWQ.forEach(function (p) { ROUTE_OF[p.id] = SETS.length + p.pack; });
 function dailyFor(day) {
@@ -13144,7 +13144,8 @@ function dailyFor(day) {
   if (day < DAILY_X) return dailyOld(day);
   if (DCACHE[day]) return DCACHE[day];
   if (DAILY_FROZEN[day]) return (DCACHE[day] = DAILY_FROZEN[day].map(function (id) { return ALLX.filter(function (p) { return p.id === id; })[0]; }));
-  const banned = {}; for (let d = Math.max(0, day - 5); d < day; d++) dailyFor(d).forEach(function (p) { banned[p.id] = 1; });
+  for (let d = DAILY_X; d < day; d++) dailyFor(d); // build earlier days first, in order
+  let banned = {}; for (let d = DAILY_X; d < day; d++) dailyFor(d).forEach(function (p) { banned[p.id] = 1; }); // never repeat a question that was already a Daily
   const order = shuffleIdx(ALLX.length, 424242 + day * 7919), out = [], cnt = {};
   function take(want, pred) {
     for (let pass = 0; pass < 2 && want > 0; pass++) {
@@ -13157,6 +13158,10 @@ function dailyFor(day) {
   }
   take(3, function (i) { return i < ALL.length; }); // three from the hand-built classics
   take(PER_DAY - out.length, function (i) { return !ALLX[i].nd; });
+  if (out.length < PER_DAY) { // every question has been a Daily once: start a fresh cycle, still skipping the last 30 days
+    banned = {}; for (let d = Math.max(DAILY_X, day - 30); d < day; d++) dailyFor(d).forEach(function (p) { banned[p.id] = 1; });
+    take(PER_DAY - out.length, function (i) { return !ALLX[i].nd; });
+  }
   const perm = shuffleIdx(out.length, 5150 + day * 31);
   return (DCACHE[day] = perm.map(function (i) { return out[i]; }));
 }
